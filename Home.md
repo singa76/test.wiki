@@ -1,3 +1,3 @@
-Welcome to the test wiki!
-
-
+    webView.stopLoading();
+    webView.loadData("", "text/html", "utf-8");
+    webView.destroy();
